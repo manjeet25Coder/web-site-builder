@@ -8,7 +8,7 @@ import Generate from './pages/Generate'
 import WebsiteEditor from './pages/Editor'
 import LiveSite from './pages/LiveSite'
 import Pricing from './pages/Pricing'
-export const serverUrl="https://web-site-builder.onrender.com"
+export const serverUrl="https://web-site-builder-25.onrender.com"
 
 const App = () => {
   useGetCurrentUser()
